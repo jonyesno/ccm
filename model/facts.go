@@ -7,6 +7,7 @@ package model
 import (
 	"context"
 	"path/filepath"
+	"runtime"
 
 	"github.com/adrg/xdg"
 )
@@ -28,8 +29,13 @@ type FactsConfig struct {
 
 // NewFactsConfig creates a new facts config with defaults options set
 func NewFactsConfig() *FactsConfig {
+	sysDir := "/etc/choria/ccm"
+	if runtime.GOOS == "freebsd" {
+		sysDir = "/usr/local/etc/choria/ccm"
+	}
+
 	return &FactsConfig{
-		SystemConfigDirectory: "/etc/choria/ccm",
+		SystemConfigDirectory: sysDir,
 		UserConfigDirectory:   filepath.Join(xdg.ConfigHome, "choria", "ccm"),
 	}
 }

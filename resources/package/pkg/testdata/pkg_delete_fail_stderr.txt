@@ -1,0 +1,1 @@
+pkg: No packages matched for pattern 'nonexistent-pkg'

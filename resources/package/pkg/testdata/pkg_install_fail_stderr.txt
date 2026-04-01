@@ -1,0 +1,1 @@
+pkg: No packages available to install matching 'nonexistent-pkg' have been found in the repositories

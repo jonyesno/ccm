@@ -1,0 +1,10 @@
+Checking integrity... done (0 conflicting)
+Deinstallation has been requested for the following 1 packages:
+
+Installed packages to be REMOVED:
+	nginx: 1.24.0_1,3
+
+Number of packages to be removed: 1
+
+[1/1] Deinstalling nginx-1.24.0_1,3...
+[1/1] Deleting files for nginx-1.24.0_1,3: 100%

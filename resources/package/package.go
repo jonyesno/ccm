@@ -10,11 +10,13 @@ import (
 	"github.com/choria-io/ccm/model"
 	"github.com/choria-io/ccm/resources/package/apt"
 	"github.com/choria-io/ccm/resources/package/dnf"
+	"github.com/choria-io/ccm/resources/package/pkg"
 )
 
 func init() {
 	dnf.Register()
 	apt.Register()
+	pkg.Register()
 }
 
 type PackageProvider interface {

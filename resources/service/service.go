@@ -8,11 +8,13 @@ import (
 	"context"
 
 	"github.com/choria-io/ccm/model"
+	"github.com/choria-io/ccm/resources/service/freebsd"
 	"github.com/choria-io/ccm/resources/service/systemd"
 )
 
 func init() {
 	systemd.Register()
+	freebsd.Register()
 }
 
 type ServiceProvider interface {
